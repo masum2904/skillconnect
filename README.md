@@ -137,7 +137,7 @@ skillconnect/
 
 | Member | Responsibility |
 |---|---|
-| Masum Thakre| Frontend |
+| Anusthan Yadav| Frontend |
 | Masum Thakre| Course service |
-| Masum Thakre| Enrollment and auth services |
-| Masum Thakre| Integration, testing, documentation |
+| Kunal Parashar| Enrollment and auth services |
+| Krishankant Silawat| Integration, testing, documentation |
